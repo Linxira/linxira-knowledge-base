@@ -7,10 +7,10 @@ use std::net::IpAddr;
 /// Canonical project links. Single source of truth for the CLI `--version`/
 /// `--help`/error tails, `lkb config check` and the server-rendered pages.
 /// Keep in sync with the `repository` field in Cargo.toml (pinned by a test).
-pub const REPOSITORY_URL: &str = "https://github.com/Linxira-OS/linxira-knowledge-base";
-pub const ISSUES_URL: &str = "https://github.com/Linxira-OS/linxira-knowledge-base/issues";
+pub const REPOSITORY_URL: &str = "https://github.com/Linxira/linxira-knowledge-base";
+pub const ISSUES_URL: &str = "https://github.com/Linxira/linxira-knowledge-base/issues";
 pub const SECURITY_URL: &str =
-    "https://github.com/Linxira-OS/linxira-knowledge-base/security/advisories/new";
+    "https://github.com/Linxira/linxira-knowledge-base/security/advisories/new";
 
 pub fn sha256_hex(bytes: &[u8]) -> String {
     let mut hasher = Sha256::new();

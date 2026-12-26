@@ -115,9 +115,9 @@ linxira-knowledge-base-enterprise-v0.2.1/
 
 ```bash
 sha256sum -c SHA256SUMS
-gh attestation verify linxira-knowledge-base-enterprise-v0.2.1.tar.gz --repo Linxira-OS/linxira-knowledge-base
+gh attestation verify linxira-knowledge-base-enterprise-v0.2.1.tar.gz --repo Linxira/linxira-knowledge-base
 ```
 
-- 仓库：https://github.com/Linxira-OS/linxira-knowledge-base
-- 问题反馈：https://github.com/Linxira-OS/linxira-knowledge-base/issues
-- 安全漏洞（私密上报）：https://github.com/Linxira-OS/linxira-knowledge-base/security/advisories/new
+- 仓库：https://github.com/Linxira/linxira-knowledge-base
+- 问题反馈：https://github.com/Linxira/linxira-knowledge-base/issues
+- 安全漏洞（私密上报）：https://github.com/Linxira/linxira-knowledge-base/security/advisories/new

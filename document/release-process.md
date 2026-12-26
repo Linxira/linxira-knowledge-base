@@ -95,9 +95,9 @@ tag 已存在时的重跑：`gh workflow run release.yml -f release_tag=v0.2.1 -
 ```bash
 sha256sum -c SHA256SUMS
 gh attestation verify lkb-solo-v0.2.1-x86_64-unknown-linux-gnu.tar.gz \
-  --repo Linxira-OS/linxira-knowledge-base
+  --repo Linxira/linxira-knowledge-base
 gh attestation verify lkb-solo-v0.2.1-windows-x64-setup.exe \
-  --repo Linxira-OS/linxira-knowledge-base
+  --repo Linxira/linxira-knowledge-base
 ```
 
 - 归档与 `SHA256SUMS` 由 GitHub Artifact Attestations 证明来源（Sigstore，绑定 workflow/commit）；当前**没有** GPG/cosign 自签密钥。
@@ -126,4 +126,4 @@ gh attestation verify lkb-solo-v0.2.1-windows-x64-setup.exe \
 - 部署资产与运维：[`deploy/README.md`](../deploy/README.md)；个人版说明（随归档分发）：[`deploy/solo/README.md`](../deploy/solo/README.md)。
 - 桌面版：构建/运行说明 [`desktop/README.md`](../desktop/README.md)；便携包组装 [`deploy/desktop/portable-zip.sh`](../deploy/desktop/portable-zip.sh)（Windows）与 [`deploy/desktop/portable-tar.sh`](../deploy/desktop/portable-tar.sh)（Linux）；sidecar/资源生成 [`scripts/build-sidecar.sh`](../scripts/build-sidecar.sh)、[`scripts/build-sidecar.ps1`](../scripts/build-sidecar.ps1)。
 - 构建策略（本地构建须先确认）：[`document/build-policy.md`](build-policy.md)。
-- 反馈：Issues https://github.com/Linxira-OS/linxira-knowledge-base/issues ；安全漏洞私密上报 https://github.com/Linxira-OS/linxira-knowledge-base/security/advisories/new 。
+- 反馈：Issues https://github.com/Linxira/linxira-knowledge-base/issues ；安全漏洞私密上报 https://github.com/Linxira/linxira-knowledge-base/security/advisories/new 。

@@ -9,7 +9,7 @@ body:
       value: |
         感谢报告问题。提交前请注意：
         - 请勿在 issue 中粘贴任何密钥、令牌、会话 cookie、数据库连接串或 `.lkb/pg.env` 内容；
-          安全漏洞请走 [Security Advisories](https://github.com/Linxira-OS/linxira-knowledge-base/security/advisories/new) 私密上报。
+          安全漏洞请走 [Security Advisories](https://github.com/Linxira/linxira-knowledge-base/security/advisories/new) 私密上报。
         - 日志与配置请脱敏后再粘贴。
   - type: input
     id: version

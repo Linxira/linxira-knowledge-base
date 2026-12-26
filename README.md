@@ -2,13 +2,13 @@
 
 **English** | [简体中文](#简体中文)
 
-[![CI](https://github.com/Linxira-OS/linxira-knowledge-base/actions/workflows/ci.yml/badge.svg)](https://github.com/Linxira-OS/linxira-knowledge-base/actions/workflows/ci.yml)
+[![CI](https://github.com/Linxira/linxira-knowledge-base/actions/workflows/ci.yml/badge.svg)](https://github.com/Linxira/linxira-knowledge-base/actions/workflows/ci.yml)
 [![License: AGPL-3.0-only core](https://img.shields.io/badge/License-AGPL--3.0--only%20core-blue.svg)](LICENSE)
 [![License: MIT OR Apache-2.0 rest](https://img.shields.io/badge/License-MIT%20OR%20Apache--2.0%20rest-green.svg)](LICENSING.md)
 [![Commercial license available](https://img.shields.io/badge/License-Commercial%20available-orange.svg)](LICENSING.md#3-commercial-license-agpl-core-only)
 [![Rust stable](https://img.shields.io/badge/rust-stable-blue.svg)](https://www.rust-lang.org/)
 
-> Repository: `Linxira-OS/linxira-knowledge-base`; crate / CLI / binary name: `lkb`.
+> Repository: `Linxira/linxira-knowledge-base`; crate / CLI / binary name: `lkb`.
 > Topics: `rag` · `knowledge-base` · `wiki` · `rust` · `self-hosted` · `mcp`
 
 **Positioning.** One retrieval kernel, three profiles — `solo`, `team`, and
@@ -222,8 +222,8 @@ Licensing is **layered** from v0.2.2 ([LICENSING.md](LICENSING.md)):
 - **Commercial license** for the core is required for closed-source embedding,
   OEM, white-labeling, closed-source SaaS, or otherwise avoiding AGPL source
   obligations. Contact the author via
-  [GitHub Issues](https://github.com/Linxira-OS/linxira-knowledge-base/issues)
-  with the `commercial-license` label (or the [organization page](https://github.com/Linxira-OS));
+  [GitHub Issues](https://github.com/Linxira/linxira-knowledge-base/issues)
+  with the `commercial-license` label (or the [organization page](https://github.com/Linxira));
   terms are negotiated case by case. There is no published sales email.
 - **v0.2.1 and earlier were MIT**; already-published artifacts keep their
   original terms and are not retroactively relicensed.
@@ -430,8 +430,8 @@ team / enterprise：设置 `profile = "team"`、`[storage] backend = "postgres"`
 - 对外分发的二进制/容器链接了核心，因此**组合产物整体按 AGPL-3.0-only 分发**；
   宽松层在不链接核心时可单独按 MIT 或 Apache-2.0 提取使用。
 - 闭源嵌入、OEM、白标、闭源 SaaS 或规避 AGPL 源码义务，需向作者申请**核心商业
-  许可**。通过 [GitHub Issues](https://github.com/Linxira-OS/linxira-knowledge-base/issues)
-  加 `commercial-license` 标签联系（或[组织主页](https://github.com/Linxira-OS)），
+  许可**。通过 [GitHub Issues](https://github.com/Linxira/linxira-knowledge-base/issues)
+  加 `commercial-license` 标签联系（或[组织主页](https://github.com/Linxira)），
   条款逐案协商；不设公开销售邮箱。
 - **v0.2.1 及更早版本按 MIT 发布**；已发布资产保持原许可证，不追溯变更。
 

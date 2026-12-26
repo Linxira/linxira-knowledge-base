@@ -5,7 +5,7 @@
 ## 1. Project Overview
 
 - **项目**：`lkb`（Layered Knowledge Base），版本 `0.2.2`（main），Rust 2021，MSRV `1.82`。许可证为分层授权：核心 `AGPL-3.0-only`，产品面 `MIT OR Apache-2.0`，核心可选商业许可（`LICENSING.md`）。一句话定位：同一检索内核，通过 solo / team / enterprise 三档 profile 提供从个人单机到企业多租户的知识库能力（`Cargo.toml`、`README.md`）。
-- **仓库身份**：GitHub 仓库 `Linxira-OS/linxira-knowledge-base`（public）；crate / 二进制 / CLI 名仍为 `lkb`；根 `Cargo.toml` 的 `license = "AGPL-3.0-only"`（整包分发）；默认分支 `main`；首次提交 2026-11-09（初始导入时为 MIT，v0.2.2 起分层）。
+- **仓库身份**：GitHub 仓库 `Linxira/linxira-knowledge-base`（public）；crate / 二进制 / CLI 名仍为 `lkb`；根 `Cargo.toml` 的 `license = "AGPL-3.0-only"`（整包分发）；默认分支 `main`；首次提交 2026-11-09（初始导入时为 MIT，v0.2.2 起分层）。
 - **三档 profile**：
   - `solo`：默认 SQLite 单文件（同一二进制也允许 PostgreSQL），单进程，默认 `auth.mode = none` 且只绑 loopback，零外部服务依赖。
   - `team`：PostgreSQL 后端，会话/Bearer 认证，共享空间。

@@ -10,7 +10,7 @@
 ## 报告漏洞
 
 - 请通过 **GitHub Security Advisories 私密上报**：
-  <https://github.com/Linxira-OS/linxira-knowledge-base/security/advisories/new>
+  <https://github.com/Linxira/linxira-knowledge-base/security/advisories/new>
 - **不要**在公开 issue、PR、讨论区或社交媒体中披露漏洞细节；也不要在任何公开渠道粘贴密钥、令牌或数据库连接串。
 - 报告请尽量包含：受影响版本/commit、部署档位（solo / team / enterprise）、复现步骤、影响评估、PoC（如可提供）。
 - 响应目标：**72 小时内**确认收到并给出初步评估（这可能是初步分类，不承诺修复时间表）；确认后与报告者协调披露与修复时间。

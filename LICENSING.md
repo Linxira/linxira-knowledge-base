@@ -62,9 +62,9 @@ want to avoid AGPL-3.0-only obligations for the core, including:
   preservation, installation information where applicable).
 
 **How to ask:** open an issue at
-<https://github.com/Linxira-OS/linxira-knowledge-base/issues> and apply the
+<https://github.com/Linxira/linxira-knowledge-base/issues> and apply the
 `commercial-license` label, or contact the organization through
-<https://github.com/Linxira-OS>. Commercial terms (scope, term, fees, support)
+<https://github.com/Linxira>. Commercial terms (scope, term, fees, support)
 are negotiated with the author case by case. No commercial license is granted
 by default. There is no published commercial price list and no separate sales
 email; the issue tracker is the single entry point.
@@ -157,8 +157,8 @@ out-of-process, as described in `CONTRIBUTING.md`.
   的分发方式。
 
 **联系方式：** 在
-<https://github.com/Linxira-OS/linxira-knowledge-base/issues> 新建 issue 并加
-`commercial-license` 标签，或通过组织主页 <https://github.com/Linxira-OS> 联系。
+<https://github.com/Linxira/linxira-knowledge-base/issues> 新建 issue 并加
+`commercial-license` 标签，或通过组织主页 <https://github.com/Linxira> 联系。
 商业条款（范围、期限、费用、支持）由作者逐案协商；默认不授予任何商业许可；仓库不
 公布商业报价，也不设单独销售邮箱，Issue 是唯一入口。
 

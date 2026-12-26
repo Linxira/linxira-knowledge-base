@@ -18,7 +18,7 @@ usage: scripts/release-notes.sh v<major>.<minor>.<patch> [--out FILE]
 
 environment:
   CHANGELOG_FILE   changelog path (default: CHANGELOG.md)
-  GITHUB_REPOSITORY  owner/repo, used for links (default: Linxira-OS/linxira-knowledge-base)
+  GITHUB_REPOSITORY  owner/repo, used for links (default: Linxira/linxira-knowledge-base)
 EOF
 }
 
@@ -55,7 +55,7 @@ version="${tag#v}"
 changelog="${CHANGELOG_FILE:-CHANGELOG.md}"
 [ -f "$changelog" ] || { echo "error: $changelog not found (run from the repository root)" >&2; exit 1; }
 
-repo="${GITHUB_REPOSITORY:-Linxira-OS/linxira-knowledge-base}"
+repo="${GITHUB_REPOSITORY:-Linxira/linxira-knowledge-base}"
 
 # The section runs from `## [<version>]` to the next level-2 heading.
 body="$(awk -v version="$version" '

@@ -76,13 +76,13 @@ export LKB_DATABASE_URL='postgres://user:pass@localhost/lkb'
 
 ```bash
 sha256sum -c SHA256SUMS                     # 校验所有下载文件
-gh attestation verify <文件> --repo Linxira-OS/linxira-knowledge-base   # 构建来源证明
+gh attestation verify <文件> --repo Linxira/linxira-knowledge-base   # 构建来源证明
 ```
 
-- 仓库：https://github.com/Linxira-OS/linxira-knowledge-base
-- 使用文档：https://github.com/Linxira-OS/linxira-knowledge-base/tree/main/docs
-- 问题反馈：https://github.com/Linxira-OS/linxira-knowledge-base/issues
-- 安全漏洞（私密上报）：https://github.com/Linxira-OS/linxira-knowledge-base/security/advisories/new
-- 发布流程与升级/回滚：https://github.com/Linxira-OS/linxira-knowledge-base/blob/main/document/release-process.md
+- 仓库：https://github.com/Linxira/linxira-knowledge-base
+- 使用文档：https://github.com/Linxira/linxira-knowledge-base/tree/main/docs
+- 问题反馈：https://github.com/Linxira/linxira-knowledge-base/issues
+- 安全漏洞（私密上报）：https://github.com/Linxira/linxira-knowledge-base/security/advisories/new
+- 发布流程与升级/回滚：https://github.com/Linxira/linxira-knowledge-base/blob/main/document/release-process.md
 
 桌面版安装包与便携包随同一 release 发布（Windows / Linux），macOS 不发布；构建与本地组装方式见仓库的 `desktop/README.md` 与 `deploy/README.md`。

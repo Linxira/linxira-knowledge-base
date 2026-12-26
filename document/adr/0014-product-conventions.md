@@ -11,7 +11,7 @@
 
 **冻结 `document/product-spec.md` 为唯一产品规范；品牌只用于显示与仓库名，运行路径/安装目录/日志/临时/keyring 标识一律用 `lkb`。**
 
-- 产品展示名 `Linxira Knowledge Base` / `Linxira 知识库`；仓库 `Linxira-OS/linxira-knowledge-base`；二进制/CLI/包/配置前缀 `lkb`；env `LKB_`；DB `lkb`/`lkb_test`。
+- 产品展示名 `Linxira Knowledge Base` / `Linxira 知识库`；仓库 `Linxira/linxira-knowledge-base`；二进制/CLI/包/配置前缀 `lkb`；env `LKB_`；DB `lkb`/`lkb_test`。
 - Windows 路径：配置 `%APPDATA%\lkb\lkb.toml`；数据 `%LOCALAPPDATA%\lkb\data`；日志 `%LOCALAPPDATA%\lkb\logs`；portable 用 `.\lkb-data`。Linux/macOS 按 XDG/Application Support 的 `lkb` 路径。
 - 禁止在文件系统路径、安装目录、数据/日志/临时目录、OS 服务/keyring 标识中使用 `Linxira`/`linxira`；发行资产品牌名是唯一例外。
 - Personal（solo，SQLite 默认，可选 PG）与 Enterprise（team/enterprise，PG）同一二进制；不得发 SQLite/PG 两个包。

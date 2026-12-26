@@ -32,7 +32,7 @@ except ModuleNotFoundError:  # pragma: no cover - older local interpreters
     sys.stderr.write("error: Python 3.11+ is required (tomllib)\n")
     raise SystemExit(2) from None
 
-REPO = "Linxira-OS/linxira-knowledge-base"
+REPO = "Linxira/linxira-knowledge-base"
 ROOT = Path(".")
 
 

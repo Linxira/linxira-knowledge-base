@@ -10,7 +10,7 @@
 | 对象 | 必须 | 禁止 / 说明 |
 | --- | --- | --- |
 | 产品展示名 | `Linxira Knowledge Base`；中文 `Linxira 知识库` | 只用于 UI/关于页/文档标题 |
-| 仓库 | `Linxira-OS/linxira-knowledge-base` | 仅仓库名；不得复制到文件系统路径 |
+| 仓库 | `Linxira/linxira-knowledge-base` | 仅仓库名；不得复制到文件系统路径 |
 | 二进制 / CLI | `lkb`（Windows `lkb.exe`） | 不得用 `linxira` 作为可执行名 |
 | 包 / crate | `lkb` | 不得新增 `linxira-*` crate 作为运行时包 |
 | 配置前缀 | `lkb.toml` | 不得用 `linxira.toml` |
@@ -107,7 +107,7 @@
 ## 7. 错误与联系
 
 - 错误响应/CLI 输出必须含稳定 `code`（如 `unauthorized`、`forbidden`、`rate_limited`、`space_quota_exceeded`）+ 本地化 `message`。
-- 反馈：GitHub Issues `https://github.com/Linxira-OS/linxira-knowledge-base/issues`；安全漏洞走私密 `https://github.com/Linxira-OS/linxira-knowledge-base/security/advisories/new`。
+- 反馈：GitHub Issues `https://github.com/Linxira/linxira-knowledge-base/issues`；安全漏洞走私密 `https://github.com/Linxira/linxira-knowledge-base/security/advisories/new`。
 - 错误页/CLI `--help`/README 指向同一入口，不出现第二个支持邮箱/域名。
 
 ## 8. 文档分层

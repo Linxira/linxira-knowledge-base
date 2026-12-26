@@ -51,8 +51,8 @@ COPY --chown=10001:10001 --from=web /src/web/dist /srv/web
 
 LABEL org.opencontainers.image.title="Linxira Knowledge Base (lkb)" \
       org.opencontainers.image.description="One kernel, three profiles: solo SQLite through enterprise PostgreSQL" \
-      org.opencontainers.image.source="https://github.com/Linxira-OS/linxira-knowledge-base" \
-      org.opencontainers.image.url="https://github.com/Linxira-OS/linxira-knowledge-base" \
+      org.opencontainers.image.source="https://github.com/Linxira/linxira-knowledge-base" \
+      org.opencontainers.image.url="https://github.com/Linxira/linxira-knowledge-base" \
       org.opencontainers.image.licenses="AGPL-3.0-only"
 
 ENV HOME=/home/lkb \
